@@ -1,0 +1,35 @@
+{
+  "17789d00-a84b-4e4a-82be-94f8b5fb2d86": {
+    "url": "db://assets/scene.scene",
+    "value": {},
+    "versionCode": 2
+  },
+  "433e0821-c5b4-44bd-81ad-61b4d9960e37": {
+    "url": "db://assets/scene.scene",
+    "value": {
+      "depends": [],
+      "dependScripts": []
+    },
+    "versionCode": 2
+  },
+  "f97b9c49-4924-49dc-9f52-5f793219946d": {
+    "url": "db://assets/scripts/NativeManagerExample.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "ff618a8c-a51a-4b8c-a2ce-683d50c0b784": {
+    "url": "db://assets/scripts/native/NativeManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "7512e6af-6989-4d94-a560-727681691499": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "a4f02bd3-505d-422a-bdc2-5fba854c4af6": {
+    "url": "db://assets/scripts/native",
+    "value": {},
+    "versionCode": 1
+  }
+}

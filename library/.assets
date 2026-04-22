@@ -1,0 +1,12 @@
+{
+    "version": "1.0.1",
+    "data": {
+        "paths": [
+            "scene.scene",
+            "scripts",
+            "scripts/NativeManagerExample.ts",
+            "scripts/native",
+            "scripts/native/NativeManager.ts"
+        ]
+    }
+}

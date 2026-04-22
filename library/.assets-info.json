@@ -1,0 +1,41 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "scene.scene.meta": {
+      "time": 1776792213582.628
+    },
+    "scene.scene": {
+      "time": 1776792213581.6533,
+      "uuid": "433e0821-c5b4-44bd-81ad-61b4d9960e37"
+    },
+    "scripts.meta": {
+      "time": 1776822449109.3684
+    },
+    "scripts/NativeManagerExample.ts.meta": {
+      "time": 1776822449111.7573
+    },
+    "scripts/native.meta": {
+      "time": 1776822449109.5159
+    },
+    "scripts/native/NativeManager.ts.meta": {
+      "time": 1776822449111.9219
+    },
+    "scripts": {
+      "time": 1776822449108.5676,
+      "uuid": "7512e6af-6989-4d94-a560-727681691499"
+    },
+    "scripts/native": {
+      "time": 1776822449108.7131,
+      "uuid": "a4f02bd3-505d-422a-bdc2-5fba854c4af6"
+    },
+    "scripts/NativeManagerExample.ts": {
+      "time": 1776793468724.715,
+      "uuid": "f97b9c49-4924-49dc-9f52-5f793219946d"
+    },
+    "scripts/native/NativeManager.ts": {
+      "time": 1776793715155.3054,
+      "uuid": "ff618a8c-a51a-4b8c-a2ce-683d50c0b784"
+    }
+  },
+  "missing": {}
+}
